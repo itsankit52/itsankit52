@@ -4,6 +4,8 @@
   <h3>Full Stack Developer &nbsp;·&nbsp; B.Tech Computer Science Student</h3>
   <p>I build full stack web apps and AI-powered tools with React, Node.js, and modern databases.</p>
 
+  <a href="https://www.linkedin.com/in/ankit-thakur-b75783310"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/ankit_52/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://ankit5.netlify.app"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ankitthakur960ak@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Purnia%2C%20Bihar%2C%20India-161B22?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
@@ -21,7 +23,7 @@ I like understanding how things work beneath the UI: how data is stored and secu
 
 - **AI-powered applications:** building retrieval-augmented generation (RAG) systems and chat interfaces that stream responses in real time.
 - **Reliable backends:** background workers, message queues, rate limiting, and monitoring with Prometheus and Grafana.
-- **Problem solving:** solving LeetCode problems in C++ and tracking them in my [DSA-SERIES](https://github.com/itsankit52/DSA-SERIES) repository.
+- **Problem solving:** solving [LeetCode](https://leetcode.com/u/ankit_52/) problems in C++ and tracking them in my [DSA-SERIES](https://github.com/itsankit52/DSA-SERIES) repository.
 
 ### What I'm Exploring Next
 
@@ -188,9 +190,11 @@ A chat assistant for everyday questions, coding help, and learning. You can ask 
 
 ## Let's Connect
 
-I'm always happy to talk about web development, AI applications, or interesting problems. The best way to reach me is by email or through my portfolio.
+I'm always happy to talk about web development, AI applications, or interesting problems. The best way to reach me is on LinkedIn or by email.
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/ankit-thakur-b75783310"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/ankit_52/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://ankit5.netlify.app"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ankitthakur960ak@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/itsankit52"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
