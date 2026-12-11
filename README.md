@@ -137,19 +137,26 @@ A platform that connects students, academic institutions and companies to close 
 
 ---
 
-<h3>🔷 ANI AI Assistant – Web Based</h3>
+<h3>🔷 Orbit.ai – AI-Powered Personal Assistant</h3>
 
 <p>
-A browser-based virtual assistant with voice commands and a futuristic UI that opens apps and websites from predefined commands.
+A conversational AI assistant for asking questions, exploring ideas, getting programming help and learning new concepts in natural language, with responses streamed in real time.
 </p>
+
+**✨ Key Features**
+
+- Context-aware, multi-turn conversations with real-time streaming responses (SSE).
+- Programming help: code generation, debugging and explanations of algorithms and errors.
+- Chat management: multiple conversations, history, search, rename and delete.
+- Stop or regenerate responses, copy messages and code snippets.
+- Markdown rendering with syntax-highlighted code, dark and light mode, and a responsive layout.
 
 **💻 Tech Stack**
 
-`HTML` `CSS` `JavaScript`
+`React.js` `JavaScript` `Vite` `CSS` `Node.js` `Express.js` `Server-Sent Events` `GroqCloud API`
 
 <p>
-  🌐 <b>Live:</b> <a href="https://ani52.netlify.app">ANI AI Assistant</a> &nbsp;|&nbsp;
-  📦 <b>Code:</b> <a href="https://github.com/itsankit52/ANI-AI-Assistant">GitHub</a>
+  📦 <b>Code:</b> <a href="https://github.com/itsankit52/ANI-AI---Orbit">GitHub</a>
 </p>
 
 ---
