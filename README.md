@@ -35,31 +35,47 @@
   <tr>
     <td align="center" width="25%"><b>Languages</b></td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=c,cpp" />
+      <img src="https://skillicons.dev/icons?i=c,cpp,js,ts" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Client Side</b></td>
+    <td align="center"><b>Frontend</b></td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,redux" />
+      <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,redux,vite" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Server Side</b></td>
+    <td align="center"><b>Backend</b></td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=nodejs,express" />
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Database</b></td>
+    <td align="center"><b>Databases</b></td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=mongodb" />
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI / GenAI</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/LLMs-A855F7?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/Workers%20AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps & Infra</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=docker,rabbitmq,prometheus,grafana,cloudflare" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,netlify,postman" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,netlify" />
     </td>
   </tr>
 </table>
@@ -71,25 +87,52 @@
   <p>Some projects I've built and worked on</p>
 </div>
 
-<h3>🔷 AcadIn – Academia-Industry Collaboration Platform</h3>
+<h3>🔷 DocuMind – Multi-Tenant RAG Document Q&A Platform</h3>
 
 <p>
-A platform designed to connect students, academic institutions, and companies by bridging the gap between education and industry. It enables students to explore internship and job opportunities, apply for positions, and connect with companies, while organizations can manage opportunities and discover talented candidates through an intuitive platform.
+Organizations upload PDF and DOCX files and ask questions about them in plain language. Answers are generated with Retrieval-Augmented Generation (RAG), streamed to the browser in real time, and cite the exact source passages. Each organization's documents, vectors and conversations are isolated from every other organization's at the database level.
 </p>
 
 **✨ Key Features**
 
-- Student and company profiles, internship and job postings, application management, and seamless interaction between academia and industry.
-- AI-powered student assessments to evaluate skills and identify knowledge gaps.
-- Personalized learning and skill recommendations.
-- AI-driven job and internship recommendations based on students' skills, interests, and assessment results.
+- Document Q&A with citations, streaming answers (SSE) and multi-turn conversations.
+- Tenant isolation enforced with PostgreSQL Row-Level Security, plus organization-filtered vector search.
+- Role-based access control (admin / member / viewer), email verification and Google sign-in.
+- Event-driven ingestion pipeline (RabbitMQ worker → chunking → embeddings → Qdrant) with retries and crash recovery.
+- Observability with Prometheus metrics, Grafana dashboards and health checks.
+- Local benchmarks: ~45% faster document processing and ~1.75× ingestion throughput after optimization.
 
 **💻 Tech Stack**
 
-`React.js` `Tailwind CSS` `TypeScript` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Bcrypt` `Cloudinary` `Google Gemini API` `REST API`
+`React 19` `Vite` `Tailwind CSS` `Node.js` `Express 5` `PostgreSQL` `Redis` `Qdrant` `RabbitMQ` `Cloudflare Workers AI` `Llama 3.3 70B` `Backblaze B2` `Prometheus` `Grafana` `Docker`
 
 <p>
-  🌐 <b>Live:</b> <a href="https://aip-qq08.onrender.com">AcadIn Platform</a>
+  🌐 <b>Live:</b> <a href="https://documind52.onrender.com">DocuMind</a> &nbsp;|&nbsp;
+  📦 <b>Code:</b> <a href="https://github.com/itsankit52/DocuMind---Multi-Tenant-RAG-Platform">GitHub</a>
+</p>
+
+---
+
+<h3>🔷 AcadIn – Academia-Industry Collaboration Platform</h3>
+
+<p>
+A platform that connects students, academic institutions and companies to close the gap between education and industry. Students explore and apply for internships and jobs, and organizations manage openings and find candidates.
+</p>
+
+**✨ Key Features**
+
+- Student and company profiles, internship and job postings, and application management.
+- AI-powered student assessments to evaluate skills and identify knowledge gaps.
+- Personalized learning and skill recommendations.
+- AI-driven job and internship recommendations based on skills, interests and assessment results.
+
+**💻 Tech Stack**
+
+`React.js` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `Bcrypt` `Cloudinary` `Google Gemini API` `REST API`
+
+<p>
+  🌐 <b>Live:</b> <a href="https://aip-qq08.onrender.com">AcadIn Platform</a> &nbsp;|&nbsp;
+  📦 <b>Code:</b> <a href="https://github.com/itsankit52/Academia-Industry-Portal">GitHub</a>
 </p>
 
 ---
@@ -97,7 +140,7 @@ A platform designed to connect students, academic institutions, and companies by
 <h3>🔷 ANI AI Assistant – Web Based</h3>
 
 <p>
-AI-powered virtual assistant with voice commands and futuristic UI.
+A browser-based virtual assistant with voice commands and a futuristic UI that opens apps and websites from predefined commands.
 </p>
 
 **💻 Tech Stack**
@@ -105,23 +148,8 @@ AI-powered virtual assistant with voice commands and futuristic UI.
 `HTML` `CSS` `JavaScript`
 
 <p>
-  🌐 <b>Live:</b> <a href="https://ani52.netlify.app">ANI AI Assistant</a>
-</p>
-
----
-
-<h3>🔷 Personal Portfolio</h3>
-
-<p>
-Modern responsive portfolio website showcasing skills and projects.
-</p>
-
-**💻 Tech Stack**
-
-`HTML` `CSS` `JavaScript`
-
-<p>
-  🌐 <b>Live:</b> <a href="https://ankit5.netlify.app">Personal Portfolio</a>
+  🌐 <b>Live:</b> <a href="https://ani52.netlify.app">ANI AI Assistant</a> &nbsp;|&nbsp;
+  📦 <b>Code:</b> <a href="https://github.com/itsankit52/ANI-AI-Assistant">GitHub</a>
 </p>
 
 ---
