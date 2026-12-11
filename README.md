@@ -156,6 +156,7 @@ A conversational AI assistant for asking questions, exploring ideas, getting pro
 `React.js` `JavaScript` `Vite` `CSS` `Node.js` `Express.js` `Server-Sent Events` `GroqCloud API`
 
 <p>
+  🌐 <b>Live:</b> <a href="https://orbit52.onrender.com/">Orbit.ai</a> &nbsp;|&nbsp;
   📦 <b>Code:</b> <a href="https://github.com/itsankit52/ANI-AI---Orbit">GitHub</a>
 </p>
 
