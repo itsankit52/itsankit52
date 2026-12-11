@@ -25,10 +25,6 @@ I like understanding how things work beneath the UI: how data is stored and secu
 - **Reliable backends:** background workers, message queues, rate limiting, and monitoring with Prometheus and Grafana.
 - **Problem solving:** solving [LeetCode](https://leetcode.com/u/ankit_52/) problems in C++ and tracking them in my [DSA-SERIES](https://github.com/itsankit52/DSA-SERIES) repository.
 
-### What I'm Exploring Next
-
-- Distributed systems and workflow orchestration, through [FlowForge](https://github.com/itsankit52/FlowForge-Distributed-Workflow-Orchestration-Platform-), a DAG-based task runner I'm currently building.
-
 ### Open To
 
 Internships, full stack roles, and collaboration on open source or MERN projects. If you're working on something interesting, I'd be happy to hear about it.
